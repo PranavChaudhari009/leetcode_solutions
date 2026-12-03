@@ -17,8 +17,17 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
+| [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
 ## Sliding Window
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
+## String
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
