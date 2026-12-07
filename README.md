@@ -18,6 +18,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0013-roman-to-integer) |
 | [0219-contains-duplicate-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -30,6 +31,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0013-roman-to-integer) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
 ## Counting
@@ -61,4 +63,8 @@
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
