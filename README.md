@@ -34,6 +34,7 @@
 | [0013-roman-to-integer](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0013-roman-to-integer) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Counting
 |  |
 | ------- |
@@ -67,4 +68,12 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0013-roman-to-integer) |
+## Stack
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
