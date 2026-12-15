@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0118-pascals-triangle](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
@@ -24,6 +25,7 @@
 | [0012-integer-to-roman](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0049-group-anagrams](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 | [0219-contains-duplicate-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
@@ -44,6 +46,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0043-multiply-strings](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0067-add-binary) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
@@ -71,6 +74,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
 |  |
