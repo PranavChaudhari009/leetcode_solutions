@@ -49,6 +49,7 @@
 | [0049-group-anagrams](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0067-add-binary) |
+| [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -68,6 +69,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0005-longest-palindromic-substring) |
+| [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
 ## Manacher
 |  |
 | ------- |
