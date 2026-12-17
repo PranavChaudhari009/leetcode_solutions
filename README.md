@@ -49,6 +49,7 @@
 | [0049-group-anagrams](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0067-add-binary) |
+| [0071-simplify-path](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
@@ -97,6 +98,7 @@
 ## Stack
 |  |
 | ------- |
+| [0071-simplify-path](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0071-simplify-path) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
