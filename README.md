@@ -16,6 +16,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0072-edit-distance](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
@@ -50,6 +51,7 @@
 | [0058-length-of-last-word](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
