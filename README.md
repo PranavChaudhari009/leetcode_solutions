@@ -55,6 +55,7 @@
 | [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 | [0344-reverse-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -75,6 +76,7 @@
 | [0005-longest-palindromic-substring](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0345-reverse-vowels-of-a-string) |
 ## Manacher
 |  |
 | ------- |
