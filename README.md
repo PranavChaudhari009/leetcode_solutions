@@ -101,6 +101,7 @@
 | [0013-roman-to-integer](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0069-sqrtx) |
 ## Stack
 |  |
 | ------- |
@@ -137,4 +138,12 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
