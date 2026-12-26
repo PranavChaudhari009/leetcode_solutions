@@ -150,8 +150,13 @@
 | [0069-sqrtx](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0278-first-bad-version) |
 ## Newton's Method
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
