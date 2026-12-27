@@ -12,6 +12,7 @@
 | [0119-pascals-triangle-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -81,6 +82,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0005-longest-palindromic-substring) |
 | [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0345-reverse-vowels-of-a-string) |
 ## Manacher
@@ -151,6 +153,7 @@
 | [0069-sqrtx](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0278-first-bad-version) |
 ## Newton's Method
