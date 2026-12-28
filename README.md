@@ -110,6 +110,7 @@
 | [0043-multiply-strings](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0069-sqrtx) |
+| [0400-nth-digit](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0400-nth-digit) |
 ## Stack
 |  |
 | ------- |
@@ -156,6 +157,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0278-first-bad-version) |
+| [0400-nth-digit](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0400-nth-digit) |
 ## Newton's Method
 |  |
 | ------- |
