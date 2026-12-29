@@ -24,6 +24,7 @@
 | [0072-edit-distance](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0119-pascals-triangle-ii) |
+| [0131-palindrome-partitioning](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 ## Hash Table
 |  |
@@ -59,6 +60,7 @@
 | [0071-simplify-path](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
 | [0344-reverse-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -126,6 +128,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0022-generate-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0131-palindrome-partitioning) |
 ## Simulation
 |  |
 | ------- |
