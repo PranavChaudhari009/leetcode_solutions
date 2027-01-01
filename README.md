@@ -15,6 +15,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0219-contains-duplicate-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 ## Dynamic Programming
 |  |
@@ -98,10 +99,12 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0049-group-anagrams) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0451-sort-characters-by-frequency](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0451-sort-characters-by-frequency) |
 ## Bucket Sort
 |  |
@@ -163,6 +166,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0278-first-bad-version) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0400-nth-digit](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0400-nth-digit) |
 ## Newton's Method
 |  |
@@ -176,4 +180,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0387-first-unique-character-in-a-string) |
+## Matrix
+|  |
+| ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
