@@ -64,6 +64,7 @@
 | [0125-valid-palindrome](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0139-word-break) |
+| [0168-excel-sheet-column-title](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0168-excel-sheet-column-title) |
 | [0344-reverse-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0383-ransom-note) |
@@ -118,6 +119,7 @@
 | [0043-multiply-strings](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0069-sqrtx) |
+| [0168-excel-sheet-column-title](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0168-excel-sheet-column-title) |
 | [0400-nth-digit](https://github.com/PranavChaudhari009/leetcode_solutions/tree/master/0400-nth-digit) |
 ## Stack
 |  |
